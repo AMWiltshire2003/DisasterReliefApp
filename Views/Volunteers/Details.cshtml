@@ -1,0 +1,7 @@
+﻿@model DisasterReliefApp.Models.Volunteer
+
+<h2>Volunteer Details</h2>
+<p><strong>Name:</strong> @Model.Name</p>
+<p><strong>Skills:</strong> @Model.Skills</p>
+<p><strong>Availability:</strong> @Model.Availability.ToShortDateString()</p>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

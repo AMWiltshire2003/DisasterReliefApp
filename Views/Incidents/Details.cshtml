@@ -1,0 +1,14 @@
+﻿@model DisasterReliefApp.Models.IncidentReport
+
+<h2>Incident Details</h2>
+
+<div>
+    <h4>@Model.Title</h4>
+    <p>@Model.Description</p>
+    <p><strong>Location:</strong> @Model.Location</p>
+    <p><strong>Date Reported:</strong> @Model.DateReported.ToShortDateString()</p>
+    <p><strong>Status:</strong> @Model.Status</p>
+</div>
+
+<a asp-action="Edit" asp-route-id="@Model.IncidentID" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

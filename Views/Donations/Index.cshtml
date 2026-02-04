@@ -1,0 +1,39 @@
+﻿@model IEnumerable<DisasterReliefApp.Models.Donation>
+
+@{
+    ViewData["Title"] = "Donations";
+}
+
+<h1>Donations</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add Donation</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Donor Name</th>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Notes</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.DonorName</td>
+                <td>@item.Item</td>
+                <td>@item.Quantity</td>
+                <td>@item.Notes</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

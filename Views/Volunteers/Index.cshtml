@@ -1,0 +1,31 @@
+﻿@model IEnumerable<DisasterReliefApp.Models.Volunteer>
+
+<h2>Volunteers</h2>
+<p>
+    <a asp-action="Create" class="btn btn-primary">Register Volunteer</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Skills</th>
+            <th>Availability</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Skills</td>
+                <td>@item.Availability.ToShortDateString()</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.VolunteerID">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.VolunteerID">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.VolunteerID">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,33 @@
+﻿@model DisasterReliefApp.Models.Donation
+
+@{
+    ViewData["Title"] = "Delete Donation";
+}
+
+<h1>Delete Donation</h1>
+
+<h3>Are you sure you want to delete this?</h3>
+
+<div>
+    <h4>Donation</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Donor Name</dt>
+        <dd class="col-sm-10">@Model.DonorName</dd>
+
+        <dt class="col-sm-2">Item</dt>
+        <dd class="col-sm-10">@Model.Item</dd>
+
+        <dt class="col-sm-2">Quantity</dt>
+        <dd class="col-sm-10">@Model.Quantity</dd>
+
+        <dt class="col-sm-2">Notes</dt>
+        <dd class="col-sm-10">@Model.Notes</dd>
+    </dl>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button> |
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>

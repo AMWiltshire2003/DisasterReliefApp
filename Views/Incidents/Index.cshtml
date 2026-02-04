@@ -1,0 +1,31 @@
+﻿@model IEnumerable<DisasterReliefApp.Models.IncidentReport>
+
+<h2>Incident Reports</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Report New Incident</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Location</th>
+            <th>Date Reported</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Description</td>
+                <td>@item.Location</td>
+                <td>@item.DateReported.ToShortDateString()</td>
+                <td>@item.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

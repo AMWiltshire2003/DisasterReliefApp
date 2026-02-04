@@ -1,0 +1,29 @@
+﻿@model DisasterReliefApp.Models.Donation
+
+@{
+    ViewData["Title"] = "Donation Details";
+}
+
+<h1>Donation Details</h1>
+
+<div>
+    <h4>Donation</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Donor Name</dt>
+        <dd class="col-sm-10">@Model.DonorName</dd>
+
+        <dt class="col-sm-2">Item</dt>
+        <dd class="col-sm-10">@Model.Item</dd>
+
+        <dt class="col-sm-2">Quantity</dt>
+        <dd class="col-sm-10">@Model.Quantity</dd>
+
+        <dt class="col-sm-2">Notes</dt>
+        <dd class="col-sm-10">@Model.Notes</dd>
+    </dl>
+</div>
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a> |
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</p>
