@@ -70,7 +70,8 @@ DisasterReliefApp/
 
 Access the app at https://localhost:7104/.
 
-Testing
+## Testing
+
 Unit Tests: Validate backend logic, data access, and API endpoints using xUnit.
 
 Integration Tests: Test end-to-end interactions with in-memory database.
@@ -84,14 +85,15 @@ Tracking incidents for government or NGO disaster response.
 
 Managing volunteers for emergency relief operations.
 
-Notes
+## Notes
+
 Passwords are hashed before storage.
 
 Data validation is enforced using data annotations.
 
 The app supports role-based access control.
 
-Author
+## Author
 Adrian Wiltshire 
 
 ---
